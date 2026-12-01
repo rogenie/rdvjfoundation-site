@@ -3,5 +3,5 @@
 window.RDVJ_CONFIG = {
   stripeOneTimeUrl: "https://donate.stripe.com/6oU14n1Sb9MxfVM6SW9R603",
   stripeMonthlyUrl: "",
-  contactEmail: ""
+  contactEmail: "light@rdvjfoundation.org"
 };
